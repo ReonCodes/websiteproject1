@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Unmute Minds — Speak. Heal. Rise.</title>
+    <meta
+      name="description"
+      content="Unmute Minds — a youth mental health campaign by Victoria University students. Speak. Heal. Rise."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="container header fade-in">
+      <div class="brand">
+        <!-- Victoria University logo you provided -->
+        <img
+          src="https://media.licdn.com/dms/image/v2/C4D0BAQGqwHl8uZV7Mw/company-logo_200_200/company-logo_200_200/0/1630511674177/victoria_university_uganda_logo?e=2147483647&v=beta&t=Qv3LFmb9eXWKB8zELjZUyl8nXvOacxvrVx5vQiOLTFI"
+          alt="Victoria University logo"
+        />
+        <div>
+          <h1>Unmute Minds</h1>
+          <div style="font-size: 13px; color: var(--muted)">
+            Speak. Heal. Rise.
+          </div>
+        </div>
+      </div>
+
+      <nav id="main-nav" class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a
+          href="contact.html"
+          class="btn-outline"
+          style="padding: 8px 12px; border-radius: 8px"
+          >Contact</a
+        >
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero fade-in delay-1">
+        <div class="hero-left">
+          <div class="kicker">Victoria University — Student Initiative</div>
+          <!-- GIF near headline for energy -->
+          <div style="display: flex; gap: 12px; align-items: center">
+            <h2 class="headline">Unmute Minds — Speak. Heal. Rise.</h2>
+            <img
+              src="https://miro.medium.com/1*SHDYfQcMJhYJ8E0YSz5LMQ.gif"
+              alt="action gif"
+              style="
+                width: 84px;
+                height: 84px;
+                object-fit: cover;
+                border-radius: 10px;
+              "
+            />
+          </div>
+
+          <p class="sub">
+            A student-led mental health campaign that breaks silence, offers
+            peer support, and connects young people to resources.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="contact.html">Join the Movement</a>
+            <a class="btn btn-outline" href="services.html">See Resources</a>
+          </div>
+
+          <div class="stats" style="margin-top: 18px">
+            <div class="stat">
+              <div style="font-weight: 700; font-size: 20px">1 in 5</div>
+              <div style="font-size: 13px">
+                young people face mental health challenges
+              </div>
+            </div>
+            <div class="stat">
+              <div style="font-weight: 700; font-size: 20px">Peer Support</div>
+              <div style="font-size: 13px">trained student listeners</div>
+            </div>
+            <div class="stat">
+              <div style="font-weight: 700; font-size: 20px">24/7</div>
+              <div style="font-size: 13px">directory & guides</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-right">
+          <div class="card">
+            <div style="display: flex; gap: 12px; align-items: center">
+              <img
+                src="https://eagle.co.ug/wp-content/uploads/2021/09/Victoria-University.jpg"
+                alt="campus"
+                style="
+                  width: 84px;
+                  height: 84px;
+                  border-radius: 8px;
+                  object-fit: cover;
+                "
+              />
+              <div>
+                <div style="font-weight: 700">
+                  Unmute Minds — Victoria University
+                </div>
+                <div style="font-size: 13px; color: var(--muted)">
+                  Student-led campaign for mental well-being
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 12px">
+              <p style="margin: 0 0 12px; color: var(--muted)">
+                Need quick help? Click Join the Movement to volunteer or submit
+                a confidential request.
+              </p>
+              <a class="btn btn-cta" href="contact.html"
+                >Volunteer / Get Help</a
+              >
+            </div>
+          </div>
+
+          <div style="margin-top: 14px" class="video-wrap">
+            <!-- small placeholder poster + play button; modal video implemented in script.js -->
+            <div style="position: relative">
+              <img
+                src="https://loretorumbek.ie/wp-content/uploads/Peer-to-peer-counselling.jpg"
+                alt="peer counselling"
+                style="
+                  width: 100%;
+                  height: 200px;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+              <div class="video-overlay">
+                <div id="play-btn" class="play-btn" title="Play video">
+                  <!-- play icon -->
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="fade-in delay-2">
+        <h2 style="margin: 18px 0 8px">How we help</h2>
+        <p class="muted" style="margin: 0 0 12px">
+          Practical support, guided conversations, and community workshops
+          designed for students.
+        </p>
+
+        <div class="grid">
+          <div class="feature">
+            <h3>Peer-to-Peer Counselling</h3>
+            <p>
+              Confidential chats with trained student listeners — book a slot or
+              submit anonymously.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Workshops & Events</h3>
+            <p>
+              Stress management, exam resilience and life-skill sessions for
+              every student.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Helpline Directory</h3>
+            <p>
+              Local and national 24/7 helplines and emergency contacts collected
+              for quick access.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Downloadable Guides</h3>
+            <p>
+              Short, evidence-based PDFs on coping strategies, supporting
+              friends, and campus wellbeing.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top: 18px">
+        <h2>Quick Gallery</h2>
+        <div class="gallery-grid">
+          <!-- clickable thumbs (data-src used by lightbox) -->
+          <div
+            class="media-thumb"
+            data-src="https://loretorumbek.ie/wp-content/uploads/Peer-to-peer-counselling.jpg"
+            data-type="image"
+            data-alt="Peer counselling image"
+          >
+            <img
+              src="https://loretorumbek.ie/wp-content/uploads/Peer-to-peer-counselling.jpg"
+              alt=""
+            />
+          </div>
+          <div
+            class="media-thumb"
+            data-src="https://ww5.msu.ac.zw/wp-content/uploads/2019/10/Mental-Health-and-Substance-Abuse-Awareness-Campaign.jpg"
+            data-type="image"
+            data-alt="Awareness campaign"
+          >
+            <img
+              src="https://ww5.msu.ac.zw/wp-content/uploads/2019/10/Mental-Health-and-Substance-Abuse-Awareness-Campaign.jpg"
+              alt=""
+            />
+          </div>
+          <div
+            class="media-thumb"
+            data-src="https://strongminds.org/wp-content/uploads/2025/08/Uganda-adolescents-in-school-group-30-1024x683.jpg"
+            data-type="image"
+            data-alt="Uganda students"
+          >
+            <img
+              src="https://strongminds.org/wp-content/uploads/2025/08/Uganda-adolescents-in-school-group-30-1024x683.jpg"
+              alt=""
+            />
+          </div>
+          <div
+            class="media-thumb"
+            data-src="https://img1.wsimg.com/isteam/ip/79df7e1c-1ccc-4a31-8d12-621e9ea3a284/Afrian%20Youth%20Mental%20Health%20Awarness%20(1).png"
+            data-type="image"
+            data-alt="African youth awareness"
+          >
+            <img
+              src="https://img1.wsimg.com/isteam/ip/79df7e1c-1ccc-4a31-8d12-621e9ea3a284/Afrian%20Youth%20Mental%20Health%20Awarness%20(1).png"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Video Modal -->
+    <div
+      id="video-modal"
+      style="
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(10, 37, 64, 0.7);
+        align-items: center;
+        justify-content: center;
+        padding: 18px;
+        z-index: 9999;
+      "
+    >
+      <div
+        style="
+          max-width: 900px;
+          width: 100%;
+          position: relative;
+          background: #000;
+          border-radius: 12px;
+          overflow: hidden;
+        "
+      >
+        <button
+          id="close-video"
+          style="
+            position: absolute;
+            right: 12px;
+            top: 12px;
+            background: var(--white);
+            border: 0;
+            border-radius: 8px;
+            padding: 8px;
+            cursor: pointer;
+          "
+        >
+          Close
+        </button>
+        <video
+          id="modal-video"
+          controls
+          style="width: 100%; height: 100%; display: block"
+        >
+          <!-- sample video; replace with your campus video file if available -->
+          <source
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <!-- Lightbox overlay -->
+    <div id="lb-overlay" class="lb-overlay">
+      <div id="lb-content" class="lb-content"></div>
+      <button id="lb-close" class="lb-close">Close</button>
+    </div>
+
+    <footer class="container">
+      <div class="footer-flex">
+        <div>
+          © <strong>Unmute Minds</strong> — Victoria University • Speak. Heal.
+          Rise.
+        </div>
+        <div class="footer-links">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

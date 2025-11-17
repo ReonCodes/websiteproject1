@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Unmute Minds</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="container header fade-in">
+      <div class="brand">
+        <img
+          src="https://media.licdn.com/dms/image/v2/C4D0BAQGqwHl8uZV7Mw/company-logo_200_200/company-logo_200_200/0/1630511674177/victoria_university_uganda_logo?e=2147483647&v=beta&t=Qv3LFmb9eXWKB8zELjZUyl8nXvOacxvrVx5vQiOLTFI"
+          alt="Victoria University logo"
+        />
+        <div>
+          <h1>Unmute Minds</h1>
+          <div style="font-size: 13px; color: var(--muted)">
+            Speak. Heal. Rise.
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a
+          href="contact.html"
+          class="btn-outline"
+          style="padding: 8px 12px; border-radius: 8px"
+          >Contact</a
+        >
+      </nav>
+    </header>
+
+    <main class="container">
+      <h2 class="fade-in delay-1">Talk to Us — Contact & Volunteer</h2>
+      <p class="muted fade-in delay-2">
+        If you prefer anonymity, check the box below. We respect your privacy.
+      </p>
+
+      <!-- ===== FORMSPREE SETUP =====
+         1) Go to https://formspree.io/ and create a free account.
+         2) Create a new form — you'll get a Form ID that looks like: f/xyzabc12
+         3) Replace "YOUR_FORMSPREE_ID" below with your ID.
+         4) Form will send submissions to the email you verified with Formspree.
+    -->
+      <div style="margin-top: 12px" class="form-card fade-in delay-3">
+        <form action=https://formspree.io/f/mqawkblo method="POST">
+          <!-- If you use Formspree, make sure to replace the action URL with your form's endpoint -->
+          <label style="display: block">
+            <div style="font-weight: 600">
+              Anonymous submission?
+              <small style="font-weight: 400; color: var(--muted)"
+                >Check to hide name & email</small
+              >
+            </div>
+            <input
+              id="anon"
+              name="anonymous"
+              type="checkbox"
+              style="transform: scale(1.2); margin-top: 6px"
+            />
+          </label>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 12px;
+              margin-top: 12px;
+            "
+          >
+            <label>
+              <div style="font-size: 13px">Full name</div>
+              <input
+                id="name"
+                class="input"
+                name="name"
+                type="text"
+                placeholder="Your name"
+              />
+            </label>
+            <label>
+              <div style="font-size: 13px">Email</div>
+              <input
+                id="email"
+                class="input"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+              />
+            </label>
+          </div>
+
+          <label style="display: block; margin-top: 12px">
+            <div style="font-size: 13px">Phone (optional)</div>
+            <input
+              class="input"
+              name="phone"
+              type="text"
+              placeholder="+256 7XX XXX XXX"
+            />
+          </label>
+
+          <label style="display: block; margin-top: 12px">
+            <div style="font-size: 13px">Type of inquiry</div>
+            <select name="type" class="input">
+              <option>Volunteer</option>
+              <option>Help request</option>
+              <option>Workshop request</option>
+              <option>Media/press</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label style="display: block; margin-top: 12px">
+            <div style="font-size: 13px">Message</div>
+            <textarea
+              name="message"
+              rows="5"
+              class="input"
+              placeholder="Tell us how we can help..."
+            ></textarea>
+          </label>
+
+          <div
+            style="
+              display: flex;
+              gap: 12px;
+              align-items: center;
+              margin-top: 12px;
+            "
+          >
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button type="reset" class="btn btn-outline">Reset</button>
+            <div class="muted" style="font-size: 13px">
+              We typically respond within 48 hours.
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <section style="margin-top: 18px">
+        <h3>Other Contacts</h3>
+        <p class="muted">Campus Support Line: +256 709 884 276</p>
+        <p class="muted">
+          For emergencies, contact campus security or local emergency services
+          immediately.
+        </p>
+      </section>
+    </main>
+
+    <footer class="container">
+      <div class="footer-flex">
+        <div>© Unmute Minds — Victoria University</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // hide name/email fields when anonymous checked
+      const anon = document.getElementById("anon");
+      const nameField = document.getElementById("name");
+      const emailField = document.getElementById("email");
+      anon &&
+        anon.addEventListener("change", (e) => {
+          if (e.target.checked) {
+            nameField.value = "Anonymous";
+            emailField.value = "anonymous@unmuteminds.local";
+            nameField.disabled = true;
+            emailField.disabled = true;
+          } else {
+            nameField.value = "";
+            emailField.value = "";
+            nameField.disabled = false;
+            emailField.disabled = false;
+          }
+        });
+    </script>
+  </body>
+</html>

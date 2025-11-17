@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gallery — Unmute Minds</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="container header fade-in">
+      <div class="brand">
+        <img
+          src="https://media.licdn.com/dms/image/v2/C4D0BAQGqwHl8uZV7Mw/company-logo_200_200/company-logo_200_200/0/1630511674177/victoria_university_uganda_logo?e=2147483647&v=beta&t=Qv3LFmb9eXWKB8zELjZUyl8nXvOacxvrVx5vQiOLTFI"
+          alt="Victoria University logo"
+        />
+        <div>
+          <h1>Unmute Minds</h1>
+          <div style="font-size: 13px; color: var(--muted)">
+            Speak. Heal. Rise.
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Resources</a>
+        <a href="gallery.html">Gallery</a>
+        <a
+          href="contact.html"
+          class="btn-outline"
+          style="padding: 8px 12px; border-radius: 8px"
+          >Contact</a
+        >
+      </nav>
+    </header>
+
+    <main class="container">
+      <h2 class="fade-in delay-1">Gallery & Media</h2>
+      <p class="muted fade-in delay-2">
+        Photos and clips from training sessions, awareness days, and campus
+        outreach.
+      </p>
+      <p class="muted">Click any image to open a larger view.</p>
+
+     <div class="gallery-grid">
+        <div
+          class="media-thumb"
+          data-src="https://loretorumbek.ie/wp-content/uploads/Peer-to-peer-counselling.jpg"
+          data-type="image"
+          data-alt="Peer counselling"
+        >
+          <img
+            src="https://loretorumbek.ie/wp-content/uploads/Peer-to-peer-counselling.jpg"
+            alt="peer counselling"
+          />
+        </div>
+
+        <div
+          class="media-thumb"
+          data-src="https://ww5.msu.ac.zw/wp-content/uploads/2019/10/Mental-Health-and-Substance-Abuse-Awareness-Campaign.jpg"
+          data-type="image"
+          data-alt="awareness campaign"
+        >
+          <img
+            src="https://ww5.msu.ac.zw/wp-content/uploads/2019/10/Mental-Health-and-Substance-Abuse-Awareness-Campaign.jpg"
+            alt="awareness campaign"
+          />
+        </div>
+
+        <div
+          class="media-thumb"
+          data-src="https://strongminds.org/wp-content/uploads/2025/08/Uganda-adolescents-in-school-group-30-1024x683.jpg"
+          data-type="image"
+          data-alt="uganda students"
+        >
+          <img
+            src="https://strongminds.org/wp-content/uploads/2025/08/Uganda-adolescents-in-school-group-30-1024x683.jpg"
+            alt="uganda students"
+          />
+        </div>
+
+        <div
+          class="media-thumb"
+          data-src="https://img1.wsimg.com/isteam/ip/79df7e1c-1ccc-4a31-8d12-621e9ea3a284/Afrian%20Youth%20Mental%20Health%20Awarness%20(1).png"
+          data-type="image"
+          data-alt="youth awareness"
+        >
+          <img
+            src="https://img1.wsimg.com/isteam/ip/79df7e1c-1ccc-4a31-8d12-621e9ea3a284/Afrian%20Youth%20Mental%20Health%20Awarness%20(1).png"
+            alt="youth awareness"
+          />
+        </div>
+
+        <div
+          class="media-thumb"
+          data-src="https://media.tenor.com/ZjG74RD4xXAAAAAM/mental-health-mental-health-action-day.gif"
+          data-type="image"
+          data-alt="mental health action"
+        >
+          <img
+            src="https://media.tenor.com/ZjG74RD4xXAAAAAM/mental-health-mental-health-action-day.gif"
+            alt="action gif"
+          />
+        </div>
+      </div>
+    </main>
+
+    <!-- Lightbox overlay -->
+    <div id="lb-overlay" class="lb-overlay">
+      <div id="lb-content" class="lb-content"></div>
+      <button id="lb-close" class="lb-close">Close</button>
+    </div>
+      
+    </main>
+
+    <footer class="container">
+      <div class="footer-flex">
+        <div>© Unmute Minds — Victoria University</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
